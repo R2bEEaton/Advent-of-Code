@@ -1,0 +1,20 @@
+# Ryan Eaton's Advent of Code 2026
+
+A repository to store my solutions for [Advent of Code 2026](https://adventofcode.com/2026).
+
+Solutions will be slightly refactored for readability before submission. In other words...
+
+```diff
++ Refactor to remove unused code
+- No logic changes allowed
+- No fixing the stupid or unnecessary checks I wrote
++ Code must produce valid solutions
+```
+
+## Epithets and Eternities
+
+This is pretty much a table of contents for my solution times and equivalent points.
+
+| Title                                      | Part One | Part Two | Total   |
+|--------------------------------------------|----------|----------|---------|
+| [Day 1: Dusty Shed](notes/01.md) | 3:37 | 0:25 | 4:02 |
