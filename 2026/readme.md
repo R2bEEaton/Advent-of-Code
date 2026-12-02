@@ -18,3 +18,4 @@ This is pretty much a table of contents for my solution times and equivalent poi
 | Title                                      | Part One | Part Two | Total   |
 |--------------------------------------------|----------|----------|---------|
 | [Day 1: Dusty Shed](notes/01.md) | 3:37 | 0:25 | 4:02 |
+| [Day 2: Fulminating Farmland](notes/02.md) | 6:51:06 | 4:32 | 6:55:38 |
