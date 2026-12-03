@@ -116,12 +116,12 @@ def create_note_file(day: int, puzzle_name: str, parta: str, delta: str, partb: 
     code_dir = Path(__file__).parent / "code"
 
     try:
-        code_a = (code_dir / f"{day_str}a.py").read_text()
+        code_a = (code_dir / f"{day_str}a.py").read_text().rstrip("\n")
     except:
         code_a = "# Code not found"
 
     try:
-        code_b = (code_dir / f"{day_str}b.py").read_text()
+        code_b = (code_dir / f"{day_str}b.py").read_text().rstrip("\n")
     except:
         code_b = "# Code not found"
 
