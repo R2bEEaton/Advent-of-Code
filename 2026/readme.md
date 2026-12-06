@@ -22,3 +22,4 @@ This is pretty much a table of contents for my solution times and equivalent poi
 | [Day 3: Foggy Forest](notes/03.md) | 7:00 | 13:49 | 20:49 |
 | [Day 4: Perilous Pier](notes/04.md) | 29:14 | 11:05 | 41:19 |
 | [Day 5: Rhythmic Factory](notes/05.md) | 25:50 | 45:20 | 1:11:10 |
+| [Day 6: Obscured Airfield](notes/06.md) | 6:21 | 1:54:42 | 2:01:03 |
