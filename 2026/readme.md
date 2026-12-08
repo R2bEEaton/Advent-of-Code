@@ -24,5 +24,6 @@ This is pretty much a table of contents for my solution times and equivalent poi
 | [Day 5: Rhythmic Factory](notes/05.md) | 25:50 | 45:20 | 1:11:10 |
 | [Day 6: Obscured Airfield](notes/06.md) | 6:21 | 1:54:42 | 2:01:03 |
 | [Day 7: Lava Flows](notes/07.md) | 10:22 | 1:20:31 | 1:30:53 |
+| [Day 8: Word Pass](notes/08.md) | 7:06 | 43:08 | 50:14 |
 
 > \* Days I accidentally slept in lol
